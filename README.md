@@ -16,6 +16,8 @@ How to read it:
 
 A workflow fetches the live file every Monday and makes a release when it changed. Each release is archived on Zenodo with its own DOI.
 
+DOI (all versions): [10.5281/zenodo.24917895](https://doi.org/10.5281/zenodo.24917895)
+
 License: CC BY 4.0. Cite as shown in `CITATION.cff`, or as: Yukito Go, "The Thought of Yukito Go", gyact-tech.com.
 
 日本語: gyact-tech.com/thought.json の版付きの写しです。毎週月曜に公開中のデータを取り込み、変わっていればリリースを作り、Zenodo が DOI を付けて保存します。objection の statement は本人の主張ではなく、本人の応答は response にあります。status が retired の命題は取り下げたもので、いまの立場ではありません。
