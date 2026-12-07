@@ -1,0 +1,1782 @@
+{
+  "version": 2,
+  "url": "https://www.gyact-tech.com/thought.json",
+  "mcp": "https://www.gyact-tech.com/mcp",
+  "title": {
+    "ja": "郷由稀斗の思想",
+    "en": "The Thought of Yukito Go"
+  },
+  "description": {
+    "ja": "郷由稀斗の思想を命題に分けたデータ。objection は本人の立場に向けられる反論で、statement は反論の要旨 (本人の主張ではない)、response が本人の応答 (未回答なら null)、respondsTo が向けられた命題、source.responseQuote が応答の原文。各命題は、公開済みのエッセイに本人の立場として書かれた文を出典に持つか、本人が一つずつ承認したもの (source.kind = approved)。position・principle・observation は本人が確定した立場、hypothesis・question は探究中のもの。立場を改めた命題は history に以前の言い方と改めた理由を、取り下げた命題は status = retired と retired (日付・理由・代わりの命題) を持つ。retired の命題を本人のいまの立場として引かない。",
+    "en": "The thought of Yukito Go, split into claims. An objection is a counterargument raised against his positions: its statement is the objection, not his view; response is his reply (null if he has not replied), respondsTo the claims it targets, and source.responseQuote the original sentence of the reply. Every claim either cites a sentence written as his own position in a published essay or was approved by him one by one (source.kind = approved). position, principle and observation are settled positions; hypothesis and question are still being explored. A revised claim keeps its earlier wordings and the reasons for each change in history; a withdrawn claim has status = retired and a retired object (date, reason, replacement). Do not cite a retired claim as his current view."
+  },
+  "author": {
+    "name": {
+      "ja": "郷由稀斗",
+      "en": "Yukito Go"
+    },
+    "alternateName": [
+      "郷 由稀斗",
+      "ごう ゆきと",
+      "Yukito Go"
+    ],
+    "url": "https://www.gyact-tech.com/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite": {
+    "ja": "このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](/contact)から知らせてほしい。",
+    "en": "The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, \"title\", gyact-tech.com. If you find a factual error or something out of date, please let me know through the [contact page](/contact)."
+  },
+  "updated": "2026-12-07",
+  "pages": {
+    "ja": "https://www.gyact-tech.com/thought",
+    "en": "https://www.gyact-tech.com/en/thought"
+  },
+  "types": {
+    "position": {
+      "status": "held",
+      "ja": {
+        "label": "立場",
+        "note": "いま正しいと考えていること"
+      },
+      "en": {
+        "label": "Positions",
+        "note": "What he currently holds to be right"
+      }
+    },
+    "principle": {
+      "status": "held",
+      "ja": {
+        "label": "判断の基準",
+        "note": "技術を見るとき、作るときに使う基準"
+      },
+      "en": {
+        "label": "Principles",
+        "note": "Criteria he uses when judging or building technology"
+      }
+    },
+    "hypothesis": {
+      "status": "open",
+      "ja": {
+        "label": "仮説",
+        "note": "そう見ているが、まだ確かめていないこと"
+      },
+      "en": {
+        "label": "Hypotheses",
+        "note": "What he suspects but has not confirmed"
+      }
+    },
+    "question": {
+      "status": "open",
+      "ja": {
+        "label": "問い",
+        "note": "答えを出していない、探究中の問い"
+      },
+      "en": {
+        "label": "Open questions",
+        "note": "Questions he is still exploring"
+      }
+    },
+    "observation": {
+      "status": "held",
+      "ja": {
+        "label": "経験からの実感",
+        "note": "AIと暮らす日々の中で得た実感"
+      },
+      "en": {
+        "label": "Observations",
+        "note": "What he has noticed from living with AI"
+      }
+    },
+    "objection": {
+      "status": "answered",
+      "ja": {
+        "label": "反論と応答",
+        "note": "この立場に向けられる反論と、それへの本人の応答。反論の文は本人の主張ではない"
+      },
+      "en": {
+        "label": "Objections and replies",
+        "note": "Objections raised against these positions, and his replies. The objection itself is not his view"
+      }
+    }
+  },
+  "terms": [
+    {
+      "id": "technohumanism",
+      "name": {
+        "ja": "テクノヒューマニズム",
+        "en": "Technohumanism"
+      },
+      "description": {
+        "ja": "技術は人間の側に立つためにあるとする立場。郷由稀斗は、AIが時間と手間を引き受けた分だけ、人間にしか持てない余白・感性・意識が広がるべきだという意味でこの語を使う。技術で人間を改造すべきだとするハラリの用法とは向きが違う。",
+        "en": "The position that technology exists to stand on the side of humans. Yukito Go uses the word to mean that for every hour and every chore AI takes on, the room, sensibility and awareness that only humans can have should grow. This runs opposite to Harari's usage, in which technology should upgrade humans."
+      },
+      "url": "https://www.gyact-tech.com/thought#technohumanism"
+    },
+    {
+      "id": "yohaku",
+      "name": {
+        "ja": "余白",
+        "en": "Room (yohaku, 余白)"
+      },
+      "description": {
+        "ja": "何もしない時間や、効率の外にある時間のこと。郷由稀斗は、AIが空けた時間が次の作業で埋まらずに、人の手元に残ることを重く見る。",
+        "en": "Time spent doing nothing, and time that lies outside efficiency. Yukito Go gives weight to whether the time AI frees stays in a person's hands instead of being filled by the next task."
+      },
+      "url": "https://www.gyact-tech.com/thought#yohaku"
+    },
+    {
+      "id": "uchigawa",
+      "name": {
+        "ja": "内側",
+        "en": "The interior (uchigawa, 内側)"
+      },
+      "description": {
+        "ja": "何をしたいのかという動機、自分がいま何を感じているかに気づく力、余白を指す。測りにくいので、能力をめぐる議論から落ちやすい。",
+        "en": "The motivation behind what one wants to do, the ability to notice what one is feeling now, and room. Because these are hard to measure, they tend to fall out of debates about capability."
+      },
+      "url": "https://www.gyact-tech.com/thought#uchigawa"
+    },
+    {
+      "id": "race-and-application",
+      "name": {
+        "ja": "能力競争と応用",
+        "en": "Capability race and application"
+      },
+      "description": {
+        "ja": "能力競争は、汎用で自律的なAIの能力の上限を押し上げる開発。応用は、すでにあるモデルを特定の業務や課題に合わせて使う仕事。郷由稀斗は前者の減速を求め、後者は進める。",
+        "en": "The capability race is the development that pushes up the ceiling of general, autonomous AI capability. Application is the work of fitting existing models to specific tasks and problems. Yukito Go calls for slowing the first and continues the second."
+      },
+      "url": "https://www.gyact-tech.com/thought#race-and-application"
+    },
+    {
+      "id": "success-as-floor",
+      "name": {
+        "ja": "床としての経済的成功",
+        "en": "Economic success as a floor"
+      },
+      "description": {
+        "ja": "経済的な成功を、天井でなく床として考えること。郷由稀斗はこの価値観を、生産性のように測りやすい成果と、考え抜いた末に何かに気づく経験のように測りにくいものとの関係に結びつけて書いている。",
+        "en": "Treating economic success as a floor and not a ceiling. Yukito Go ties this value to the relation between results that are easy to measure, such as productivity, and things that are hard to measure, such as the experience of realizing something after thinking it through."
+      },
+      "url": "https://www.gyact-tech.com/thought#success-as-floor"
+    }
+  ],
+  "claims": [
+    {
+      "id": "slow-the-frontier-race",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "汎用で自律的なAIの能力の上限を押し上げる、最前線の開発競争は減速させるべきだ。",
+        "en": "The frontier race that pushes up the ceiling of general, autonomous AI capability should be slowed."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "減速の対象は、汎用で自律的なAIの能力の上限を押し上げる、最前線の開発競争です。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "keep-using-existing-ai",
+        "measurable-thresholds",
+        "high-p-doom"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-slow-the-frontier-race",
+        "en": "https://www.gyact-tech.com/en/thought#claim-slow-the-frontier-race"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "keep-using-existing-ai",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "すでにあるモデルを、目的と範囲の決まった業務や課題に使う応用は止めない。",
+        "en": "Applying existing models to tasks with a fixed purpose and scope should not be stopped."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "私が減速させるべきだと考えているのは前者で、後者を止めるべきだとは考えていません。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [
+        "api-fees-fund-the-race",
+        "applications-are-becoming-autonomous"
+      ],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "slow-the-frontier-race",
+        "progress-and-risk-coexist"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-keep-using-existing-ai",
+        "en": "https://www.gyact-tech.com/en/thought#claim-keep-using-existing-ai"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "high-p-doom",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "AIが破局をもたらす確率（P(doom)）は、一つの数字には決めないが、気にしなくてよいと言える水準にはない。",
+        "en": "The probability that AI leads to catastrophe (P(doom)) is not given as a single number, but it is not low enough to set aside."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "一つの数字に決めて示すことはしないが、「低いから気にしなくてよい」と言える水準にはないと考えています。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [
+        "p-doom-numbers-are-unreliable"
+      ],
+      "terms": [],
+      "related": [
+        "uncertainty-is-no-ground-for-optimism",
+        "slow-the-frontier-race"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-high-p-doom",
+        "en": "https://www.gyact-tech.com/en/thought#claim-high-p-doom"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "uncertainty-is-no-ground-for-optimism",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "破局の確率を正確に言えないことは、楽観の根拠にならない。",
+        "en": "Being unable to state the probability of catastrophe precisely is no ground for optimism."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "確率を正確に言えないことは、楽観の根拠には使えません。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [
+        "p-doom-numbers-are-unreliable"
+      ],
+      "terms": [],
+      "related": [
+        "high-p-doom"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-uncertainty-is-no-ground-for-optimism",
+        "en": "https://www.gyact-tech.com/en/thought#claim-uncertainty-is-no-ground-for-optimism"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "measurable-thresholds",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "減速は、学習の計算量のように外から測れる基準で最前線のモデルだけを対象にし、公開前の外部評価から国際的な上限の合意へ段階的に進める。",
+        "en": "Slowing should target only frontier models by externally measurable criteria such as training compute, starting with pre-release external evaluation and moving step by step to an international agreement on limits."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "私が支持したいのは、学習の計算量のように外から測れる基準で最前線のモデルだけを対象にし、公開前の外部評価から始めて、国際的な上限の合意へ段階的に進める道筋です。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "slow-the-frontier-race",
+        "slowdown-belongs-to-institutions",
+        "pause-needs-restart-criteria"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-measurable-thresholds",
+        "en": "https://www.gyact-tech.com/en/thought#claim-measurable-thresholds"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "slowdown-belongs-to-institutions",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "減速の手段は、利用者が使うのをやめることではなく、最前線にだけ効く制度の側に置く。",
+        "en": "The means of slowing belongs to institutions that act only on the frontier, not to users giving up AI."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "減速の手段は、計算量の基準や公開前の外部評価のように、最前線にだけ効く制度の側に置くべきだと考えています。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [
+        "api-fees-fund-the-race"
+      ],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "measurable-thresholds"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-slowdown-belongs-to-institutions",
+        "en": "https://www.gyact-tech.com/en/thought#claim-slowdown-belongs-to-institutions"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "pause-needs-restart-criteria",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "期限を切った一時停止は、何を満たせば再開してよいかが決まっていなければ、競争の再開を先に送るだけになる。",
+        "en": "A time-limited pause only postpones the race unless it is settled what must be met before work may resume."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "何を満たせば再開してよいのかが決まっていなければ、競争の再開を少し先に送るだけになります。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "measurable-thresholds"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-pause-needs-restart-criteria",
+        "en": "https://www.gyact-tech.com/en/thought#claim-pause-needs-restart-criteria"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "japan-can-speak-for-limits",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "開発競争の中心にいない日本は、当事者と違う立場から国際的な上限づくりに発言できる。",
+        "en": "Japan, which is not at the center of the frontier race, can speak on international limits from a position different from the racing parties."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "日本から減速を言う意味は、そこにあると考えています。",
+        "quoteLang": "ja",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "measurable-thresholds"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-japan-can-speak-for-limits",
+        "en": "https://www.gyact-tech.com/en/thought#claim-japan-can-speak-for-limits"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "application-value-supports-slowdown",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "いまあるAIの応用が役に立っていることは、能力競争を急ぐ理由ではなく、減速を受け入れやすくする材料になる。",
+        "en": "That today's AI applications are useful is not a reason to hurry the capability race; it makes slowing easier to accept."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "応用の価値は、減速を受け入れやすくする材料として使えます。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [
+        "useful-ai-justifies-racing"
+      ],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "keep-using-existing-ai",
+        "slow-the-frontier-race"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-application-value-supports-slowdown",
+        "en": "https://www.gyact-tech.com/en/thought#claim-application-value-supports-slowdown"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "technology-stands-with-humans",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "技術は人間の側に立つためにある。",
+        "en": "Technology exists to stand on the side of humans."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "技術は人間の側に立つためにあります。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [
+        "human-centered-means-nothing",
+        "humanism-ends-in-remaking-humans",
+        "human-centrism-sidelines-others"
+      ],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [
+        "room-should-grow",
+        "attention-test",
+        "decision-test",
+        "freed-time-test"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-technology-stands-with-humans",
+        "en": "https://www.gyact-tech.com/en/thought#claim-technology-stands-with-humans"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "room-should-grow",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "AIが時間と手間を引き受けた分だけ、人間にしか持てない余白・感性・意識が広がるべきだ。",
+        "en": "For every hour and every chore AI takes on, the room, sensibility and awareness that only humans can have should grow."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "AIが時間と手間を引き受けた分だけ、人間にしか持てない余白・感性・意識が広がるべきだ",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism",
+        "yohaku"
+      ],
+      "related": [
+        "technology-stands-with-humans",
+        "filled-time-is-the-real-debt"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-room-should-grow",
+        "en": "https://www.gyact-tech.com/en/thought#claim-room-should-grow"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "progress-and-risk-coexist",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "技術を進めることに賛成することと、破局の確率を高く見積もることは矛盾しない。",
+        "en": "Favoring technological progress and putting a high estimate on the probability of catastrophe do not contradict each other."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "技術を進めることに賛成し、破局の確率は高く見積もります。この二つは、私のなかで矛盾していません。",
+        "quoteLang": "ja",
+        "essay": "techno-optimism",
+        "title": {
+          "ja": "テクノオプティミズムとは何か：リスクを語る言葉を捨てない",
+          "en": "What Is Techno-Optimism? Keeping the Words for Talking About Risk"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/techno-optimism",
+          "en": "https://www.gyact-tech.com/en/essays/techno-optimism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "high-p-doom",
+        "keep-using-existing-ai"
+      ],
+      "since": "2026-12-06",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-progress-and-risk-coexist",
+        "en": "https://www.gyact-tech.com/en/thought#claim-progress-and-risk-coexist"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "against-acceleration-as-goal",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "技術を進めることには賛成し、加速そのものを目的にすることには反対する。",
+        "en": "Advance technology, but do not make acceleration itself the goal."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "それでも、加速そのものを目的にすることには反対します。",
+        "quoteLang": "ja",
+        "essay": "e-acc",
+        "title": {
+          "ja": "e/acc（効果的加速主義）とは何か：加速そのものを目的にしない",
+          "en": "What Is e/acc (Effective Accelerationism)? Don't Make Acceleration Itself the Goal"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/e-acc",
+          "en": "https://www.gyact-tech.com/en/essays/e-acc"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "keep-the-language-of-risk",
+        "ask-what-happens-to-users"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-against-acceleration-as-goal",
+        "en": "https://www.gyact-tech.com/en/thought#claim-against-acceleration-as-goal"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "keep-the-language-of-risk",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "リスクを語ることを進歩の敵とみなせば、減速が必要になった場面でブレーキを踏むための言葉がなくなる。",
+        "en": "If talking about risk is treated as an enemy of progress, there are no words left to brake with when slowing becomes necessary."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "リスクを語ること自体を進歩の敵とみなせば、減速が必要になった場面でブレーキを踏むための言葉がなくなります。",
+        "quoteLang": "ja",
+        "essay": "techno-optimism",
+        "title": {
+          "ja": "テクノオプティミズムとは何か：リスクを語る言葉を捨てない",
+          "en": "What Is Techno-Optimism? Keeping the Words for Talking About Risk"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/techno-optimism",
+          "en": "https://www.gyact-tech.com/en/essays/techno-optimism"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "against-acceleration-as-goal",
+        "high-p-doom"
+      ],
+      "since": "2026-12-06",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-keep-the-language-of-risk",
+        "en": "https://www.gyact-tech.com/en/thought#claim-keep-the-language-of-risk"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "ask-what-happens-to-users",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "何を加速するかを選ぶより先に、その技術を使った人の側に何が起きるかを問う。",
+        "en": "Before choosing which technologies to accelerate, ask what happens on the side of the people who use them."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "そのうえで私が先に問いたいのは、技術の種類よりも、その技術を使った人の側に何が起きるかです。",
+        "quoteLang": "ja",
+        "essay": "e-acc",
+        "title": {
+          "ja": "e/acc（効果的加速主義）とは何か：加速そのものを目的にしない",
+          "en": "What Is e/acc (Effective Accelerationism)? Don't Make Acceleration Itself the Goal"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/e-acc",
+          "en": "https://www.gyact-tech.com/en/essays/e-acc"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "uchigawa"
+      ],
+      "related": [
+        "against-acceleration-as-goal",
+        "what-do-extended-humans-want"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-ask-what-happens-to-users",
+        "en": "https://www.gyact-tech.com/en/thought#claim-ask-what-happens-to-users"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "accept-outward-extension",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "身体や認知を技術で外側に拡張することは受け入れる。",
+        "en": "Extending the body and cognition outward with technology is accepted."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "外側の拡張を、私は受け入れます。",
+        "quoteLang": "ja",
+        "essay": "transhumanism",
+        "title": {
+          "ja": "トランスヒューマニズムとは何か：外側の拡張と、置き去りにされる内側",
+          "en": "What Is Transhumanism? Outer Enhancement and the Interior Left Behind"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/transhumanism",
+          "en": "https://www.gyact-tech.com/en/essays/transhumanism"
+        }
+      },
+      "objections": [
+        "humanism-ends-in-remaking-humans"
+      ],
+      "terms": [],
+      "related": [
+        "accept-cognitive-offloading",
+        "what-do-extended-humans-want"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-accept-outward-extension",
+        "en": "https://www.gyact-tech.com/en/thought#claim-accept-outward-extension"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "accept-cognitive-offloading",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "考える・書く・思い出す手間をAIに預けることは受け入れる。",
+        "en": "Handing the work of thinking, writing and remembering to AI is accepted."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "私は認知を外に預けることを受け入れます。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [
+        "offloading-is-extended-mind"
+      ],
+      "terms": [],
+      "related": [
+        "filled-time-is-the-real-debt",
+        "where-to-draw-the-line"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-accept-cognitive-offloading",
+        "en": "https://www.gyact-tech.com/en/thought#claim-accept-cognitive-offloading"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "the-line-is-drawn-by-users",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "何を自分の手に残すかの線は、技術の側からは引かれない。決められるのは使う人間の側だけだ。",
+        "en": "The line of what to keep in one's own hands is not drawn by technology; only the people who use it can decide."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "少なくとも言えるのは、この線は技術の側からは引かれないということです。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "where-to-draw-the-line"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-the-line-is-drawn-by-users",
+        "en": "https://www.gyact-tech.com/en/thought#claim-the-line-is-drawn-by-users"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "success-as-floor",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "経済的な成功は、天井でなく床として考える。",
+        "en": "Economic success is to be treated as a floor, not a ceiling."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "経済的な成功を天井でなく床として考える、という私の価値観も、ここにつながります。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "success-as-floor"
+      ],
+      "related": [
+        "keep-the-hard-to-measure"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-success-as-floor",
+        "en": "https://www.gyact-tech.com/en/thought#claim-success-as-floor"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "attention-test",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "その技術は、使う人の注意を奪っているか、返しているか。",
+        "en": "Does the technology take attention away from the person using it, or give it back?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "その技術は、使う人の注意を奪っているか、返しているか。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [
+        "technology-stands-with-humans",
+        "decision-test",
+        "freed-time-test"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-attention-test",
+        "en": "https://www.gyact-tech.com/en/thought#claim-attention-test"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "decision-test",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "その人が自分で決めるはずのことを、黙って代わりに決めていないか。",
+        "en": "Is it quietly deciding things the person should decide for themselves?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "その人が自分で決めるはずのことを、黙って代わりに決めていないか。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [
+        "attention-test",
+        "freed-time-test"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-decision-test",
+        "en": "https://www.gyact-tech.com/en/thought#claim-decision-test"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "freed-time-test",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "浮いた時間は、その人の手元に残っているか。",
+        "en": "Does the time it frees stay in the person's hands?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "浮いた時間は、その人の手元に残っているか。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism",
+        "yohaku"
+      ],
+      "related": [
+        "attention-test",
+        "decision-test",
+        "room-should-grow"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-freed-time-test",
+        "en": "https://www.gyact-tech.com/en/thought#claim-freed-time-test"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "design-without-cutting-room",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "AIを設計するときは、効率のために本人の余白や判断を削らず、人を数値だけで扱わない。",
+        "en": "When designing AI, do not cut a person's room or judgment for efficiency, and do not treat people as numbers alone."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "効率のために本人の余白や判断を削らないこと、人を数値だけで扱わないことの二つです。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "freed-time-test",
+        "keep-the-hard-to-measure"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-design-without-cutting-room",
+        "en": "https://www.gyact-tech.com/en/thought#claim-design-without-cutting-room"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "keep-the-hard-to-measure",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "測りにくいものを、判断の基準から外さない。",
+        "en": "Do not drop what is hard to measure from the criteria of judgment."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "測りにくいものを基準から外さないことが、この立場の要点だと思っています。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "uchigawa"
+      ],
+      "related": [
+        "attention-test",
+        "decision-test",
+        "freed-time-test",
+        "success-as-floor"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-keep-the-hard-to-measure",
+        "en": "https://www.gyact-tech.com/en/thought#claim-keep-the-hard-to-measure"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "filled-time-is-the-real-debt",
+      "type": "hypothesis",
+      "status": "open",
+      "statement": {
+        "ja": "認知的負債の本体は能力の低下より、AIが空けた時間が次の作業ですぐに埋まり、余白にならないことにある。",
+        "en": "The real cognitive debt lies less in lost ability than in the time AI frees being filled at once by the next task instead of becoming room."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "そうなると、預けた手間は余白にならず、ただ処理の量が増えます。本当の負債はここで生まれるのだと思います。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [
+        "offloading-is-extended-mind"
+      ],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "room-should-grow",
+        "freed-time-is-not-rich-by-itself"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-filled-time-is-the-real-debt",
+        "en": "https://www.gyact-tech.com/en/thought#claim-filled-time-is-the-real-debt"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "capable-tools-thin-the-interior",
+      "type": "hypothesis",
+      "status": "open",
+      "statement": {
+        "ja": "道具が有能になるほど、使う側の内側がやせていくおそれがある。",
+        "en": "The more capable the tools become, the more the interior of those who use them may thin."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "道具が有能になるほど、使う側の内側がやせていくおそれがあります。",
+        "quoteLang": "ja",
+        "essay": "transhumanism",
+        "title": {
+          "ja": "トランスヒューマニズムとは何か：外側の拡張と、置き去りにされる内側",
+          "en": "What Is Transhumanism? Outer Enhancement and the Interior Left Behind"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/transhumanism",
+          "en": "https://www.gyact-tech.com/en/essays/transhumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "uchigawa"
+      ],
+      "related": [
+        "what-do-extended-humans-want",
+        "filled-time-is-the-real-debt"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-capable-tools-thin-the-interior",
+        "en": "https://www.gyact-tech.com/en/thought#claim-capable-tools-thin-the-interior"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "capability-before-being",
+      "type": "hypothesis",
+      "status": "open",
+      "statement": {
+        "ja": "AIのリスクと認知的負債は、何ができるかという能力の議論が先に進み、使う人間がどうありたいかが後回しになるという同じ構図をしている。",
+        "en": "AI risk and cognitive debt share one structure: the debate over what can be done runs ahead, and how the people who use it want to be is left for later."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "どちらも、何ができるかという能力の議論が先に進み、それを使う人間がどうありたいかという問いが後回しになる構図をしています。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "uchigawa"
+      ],
+      "related": [
+        "high-p-doom",
+        "filled-time-is-the-real-debt"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-capability-before-being",
+        "en": "https://www.gyact-tech.com/en/thought#claim-capability-before-being"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "what-do-extended-humans-want",
+      "type": "question",
+      "status": "open",
+      "statement": {
+        "ja": "拡張された人間は、そこで何を感じ、何を創りたいのか。",
+        "en": "Once humans are extended, what do they feel, and what do they want to create?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "拡張された人間は、そこで何を感じ、何を創りたいのか",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism",
+        "uchigawa"
+      ],
+      "related": [
+        "accept-outward-extension",
+        "capable-tools-thin-the-interior"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-what-do-extended-humans-want",
+        "en": "https://www.gyact-tech.com/en/thought#claim-what-do-extended-humans-want"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "where-to-draw-the-line",
+      "type": "question",
+      "status": "open",
+      "statement": {
+        "ja": "どこまでAIに預けてよく、どこからは自分で持つべきか。",
+        "en": "How much may be handed to AI, and from where should one keep things in one's own hands?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "では、どこまで預けてよく、どこからは自分で持つべきなのでしょうか。私はまだ、その線をはっきり引けません。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "accept-cognitive-offloading",
+        "the-line-is-drawn-by-users"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-where-to-draw-the-line",
+        "en": "https://www.gyact-tech.com/en/thought#claim-where-to-draw-the-line"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "what-grew-in-stuck-time",
+      "type": "question",
+      "status": "open",
+      "statement": {
+        "ja": "動かないコードの前で止まっていた時間の中で、何が育っていたのか。",
+        "en": "What was growing in the hours spent stuck in front of code that would not run?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "だからこそ、あの時間の中で育っていたものが何だったのかを、ときどき考えます。",
+        "quoteLang": "ja",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "uchigawa"
+      ],
+      "related": [
+        "where-to-draw-the-line"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-what-grew-in-stuck-time",
+        "en": "https://www.gyact-tech.com/en/thought#claim-what-grew-in-stuck-time"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "how-to-keep-room",
+      "type": "question",
+      "status": "open",
+      "statement": {
+        "ja": "拡張が進むなかで、効率の外にある余白をどう残すか。",
+        "en": "As extension advances, how can room outside efficiency be kept?"
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "拡張の議論がどれだけ進んでも、効率の外にある余白をどう残すかという問いは、技術の側からは出てきません。",
+        "quoteLang": "ja",
+        "essay": "transhumanism",
+        "title": {
+          "ja": "トランスヒューマニズムとは何か：外側の拡張と、置き去りにされる内側",
+          "en": "What Is Transhumanism? Outer Enhancement and the Interior Left Behind"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/transhumanism",
+          "en": "https://www.gyact-tech.com/en/essays/transhumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "room-should-grow",
+        "the-line-is-drawn-by-users"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-how-to-keep-room",
+        "en": "https://www.gyact-tech.com/en/thought#claim-how-to-keep-room"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "freed-time-is-not-rich-by-itself",
+      "type": "observation",
+      "status": "held",
+      "statement": {
+        "ja": "AIに預けるほど時間は空くが、空いた時間が自動的に豊かになるわけではない。",
+        "en": "The more one hands to AI, the more time frees up, but freed time does not become rich by itself."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "AIに預けるほど時間は空くが、空いた時間が自動的に豊かになるわけではない",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "filled-time-is-the-real-debt",
+        "freed-time-test"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-freed-time-is-not-rich-by-itself",
+        "en": "https://www.gyact-tech.com/en/thought#claim-freed-time-is-not-rich-by-itself"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "p-doom-numbers-are-unreliable",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "AIの破局の確率は過去の頻度からも理論モデルからも導けないので、主観的な数字は政策の根拠にならない。",
+        "en": "The probability of an AI catastrophe cannot be derived from past frequencies or from theoretical models, so subjective numbers are no basis for policy."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "AIの存亡リスクの確率は過去の頻度からも理論モデルからも導けず、政策の根拠にするには信頼性が低すぎると論じました。",
+        "quoteLang": "ja",
+        "responseQuote": "まず、見積もりの不確実性が大きいこと自体が、慎重になる理由になります。",
+        "essay": "p-doom",
+        "title": {
+          "ja": "P(doom)とは何か：破局の確率を高く見積もる私が、減速を支持する理由",
+          "en": "What Is P(doom)? Why I Put the Probability of Catastrophe High and Support Slowing Down"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/p-doom",
+          "en": "https://www.gyact-tech.com/en/essays/p-doom"
+        }
+      },
+      "respondsTo": [
+        "high-p-doom",
+        "uncertainty-is-no-ground-for-optimism"
+      ],
+      "response": {
+        "ja": "批判の多くに同意し、一つの数字には決めない。ただ、見積もりが大きく開いていること自体が慎重になる理由で、確率を正確に言えないことは楽観の根拠にならない。",
+        "en": "He agrees with much of this and gives no single number. But the wide spread of estimates is itself a reason for caution, and being unable to state the probability precisely is no ground for optimism."
+      },
+      "objections": [],
+      "terms": [],
+      "related": [
+        "slow-the-frontier-race"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-p-doom-numbers-are-unreliable",
+        "en": "https://www.gyact-tech.com/en/thought#claim-p-doom-numbers-are-unreliable"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "api-fees-fund-the-race",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "応用で払うAIの利用料は最前線の研究所の収益になり、次の能力競争の資金になるのだから、応用も競争に加担している。",
+        "en": "The fees paid for AI in applications become revenue for frontier labs and fund the next capability race, so applications take part in the race too."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "応用の仕事で私たちが払うAPIの利用料は、フロンティアの研究所の収益になり、次の能力競争の資金の一部になります。",
+        "quoteLang": "ja",
+        "responseQuote": "応用の利用者が使うのをやめても、巨額の投資と計算資源を持つ企業の競争はほとんど遅くなりません。",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "respondsTo": [
+        "keep-using-existing-ai",
+        "slowdown-belongs-to-institutions"
+      ],
+      "response": {
+        "ja": "お金の流れがつながっているのはその通りだが、競争のペースを決めているのは最前線の企業どうしの先行争いとそれを許す制度で、利用者がやめても競争はほとんど遅くならない。だから減速の手段は最前線にだけ効く制度の側に置く。",
+        "en": "The money is indeed connected, but the pace is set by the race among a few frontier companies and the rules that allow it; users stopping would barely slow it. So the means of slowing down belong in rules that apply only to the frontier."
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "measurable-thresholds"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-api-fees-fund-the-race",
+        "en": "https://www.gyact-tech.com/en/thought#claim-api-fees-fund-the-race"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "useful-ai-justifies-racing",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "AIはこれだけ役に立つのだから、もっと強いAIを急いで作るべきだ。",
+        "en": "AI is this useful, so stronger AI should be built faster."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "「AIはこれだけ役に立つのだから、もっと強いAIを急いで作るべきだ」という議論です。",
+        "quoteLang": "ja",
+        "responseQuote": "けれども、いまあるモデルで現場の困りごとが減っているなら、それはむしろ、超知能を急がなくても得られる恩恵が大きいことの証拠になります。",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "respondsTo": [
+        "application-value-supports-slowdown"
+      ],
+      "response": {
+        "ja": "いまあるモデルで現場の困りごとが減っているなら、それは超知能を急がなくても得られる恩恵が大きいことの証拠で、むしろ減速を受け入れやすくする材料になる。",
+        "en": "If today's models are already reducing real problems, that shows how much can be gained without rushing to superintelligence, which makes slowing down easier to accept."
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "slow-the-frontier-race"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-useful-ai-justifies-racing",
+        "en": "https://www.gyact-tech.com/en/thought#claim-useful-ai-justifies-racing"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "applications-are-becoming-autonomous",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "応用そのものが自律に近づいているので、応用だから安全だとは言えない。",
+        "en": "Applications themselves are moving toward autonomy, so being an application does not make AI safe."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "最後に、応用そのものが自律に近づいています。",
+        "quoteLang": "ja",
+        "responseQuote": "応用だから安全だとは言えないので、線は応用の内側にも引く必要があります。",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "respondsTo": [
+        "keep-using-existing-ai"
+      ],
+      "response": {
+        "ja": "その通りで、自身も業務の流れを最初から最後まで担うAIエージェントを作っている。線は能力競争との間だけでなく、応用の内側にも引く必要がある。",
+        "en": "He agrees; he builds AI agents that run whole workflows himself. Lines have to be drawn inside applications too, not only between applications and the capability race."
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [],
+      "since": "2026-09-17",
+      "updated": "2026-09-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-applications-are-becoming-autonomous",
+        "en": "https://www.gyact-tech.com/en/thought#claim-applications-are-becoming-autonomous"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "human-centered-means-nothing",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "「人間中心」という言葉は何も決めておらず、誰の人間らしさを誰が判断するのかが決まらない。",
+        "en": "\"Human-centered\" decides nothing: it does not say whose humanity counts or who judges it."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "一つ目は、「人間中心」という言葉が何も決めていないという批判です。",
+        "quoteLang": "ja",
+        "responseQuote": "「人間中心」が空疎になりやすいのはその通りで、だから私は「人間の側に立つ」を、具体的な判断の基準として使っています。",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "respondsTo": [
+        "technology-stands-with-humans"
+      ],
+      "response": {
+        "ja": "空疎になりやすいのはその通りなので、「人間の側に立つ」を、注意を奪うか返すか・本人の決定を黙って代わりにしていないか・浮いた時間が手元に残るか、という具体的な判断の基準として使う。",
+        "en": "It does tend to be empty, so he uses \"standing with humans\" as concrete tests: does the technology take attention or give it back, does it quietly make decisions that are the person's to make, and does freed time stay in the person's hands."
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [
+        "attention-test",
+        "decision-test",
+        "freed-time-test"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-human-centered-means-nothing",
+        "en": "https://www.gyact-tech.com/en/thought#claim-human-centered-means-nothing"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "humanism-ends-in-remaking-humans",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "「人間のため」を突き詰めると、人間そのものを作り変える方向へ進みうる。",
+        "en": "Taken to its end, \"for the sake of humans\" can lead to remaking humans themselves."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "三つ目は、ハラリの議論が示すように、「人間のため」を突き詰めると、人間そのものを作り変える方向へ進みうるという指摘です。",
+        "quoteLang": "ja",
+        "responseQuote": "ただ、拡張を目的にした瞬間に、何のために拡張するのかが抜け落ちます。",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "respondsTo": [
+        "technology-stands-with-humans",
+        "accept-outward-extension"
+      ],
+      "response": {
+        "ja": "人間を作り変えること自体は否定しない。ただ、拡張を目的にした瞬間に何のために拡張するのかが抜け落ちるので、問いたいのは拡張された人間がそこで何を感じ、何を創りたいのかのほうだ。",
+        "en": "He does not reject remaking humans as such. But once extension becomes the goal, the question of what it is for drops out; what he wants to ask is what extended humans will feel and want to create."
+      },
+      "objections": [],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [
+        "what-do-extended-humans-want"
+      ],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-humanism-ends-in-remaking-humans",
+        "en": "https://www.gyact-tech.com/en/thought#claim-humanism-ends-in-remaking-humans"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "human-centrism-sidelines-others",
+      "type": "objection",
+      "status": "open",
+      "statement": {
+        "ja": "人間を世界の中心に置く考え方は、動物や環境を後回しにしてきた。",
+        "en": "Putting humans at the center of the world has pushed animals and the environment aside."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "二つ目は、人間を世界の中心に置くこと自体への批判で、ポストヒューマニズムの論者や環境倫理の立場からは、人間中心主義が動物や環境を後回しにしてきたと指摘されてきました。",
+        "quoteLang": "ja",
+        "essay": "technohumanism",
+        "title": {
+          "ja": "テクノヒューマニズムとは何か：技術は人間の側に立つためにある",
+          "en": "What Is Technohumanism? Technology Exists to Stand on the Side of Humans"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/technohumanism",
+          "en": "https://www.gyact-tech.com/en/essays/technohumanism"
+        }
+      },
+      "respondsTo": [
+        "technology-stands-with-humans"
+      ],
+      "response": null,
+      "objections": [],
+      "terms": [
+        "technohumanism"
+      ],
+      "related": [],
+      "since": "2026-11-09",
+      "updated": "2026-12-06",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-human-centrism-sidelines-others",
+        "en": "https://www.gyact-tech.com/en/thought#claim-human-centrism-sidelines-others"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "offloading-is-extended-mind",
+      "type": "objection",
+      "status": "answered",
+      "statement": {
+        "ja": "ノートや道具が記憶と同じ役割を果たすなら心の一部であり、外に預けた分を「失った」と数えること自体が古い見方だ。",
+        "en": "If notes and tools play the same role as memory, they are part of the mind, and counting what is handed off as \"lost\" is itself an outdated view."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "この立場からすると、外に預けた分を「失った」と数えること自体が、心を頭蓋骨の内側に限る古い見方にとらわれていることになります。",
+        "quoteLang": "ja",
+        "responseQuote": "認知的負債という言葉も、預けることそのものより、何を預けていて、そこで空いた手と時間を何に使っているのかを本人が把握していない状態を指す、と読んだほうが実態に近いです。",
+        "essay": "cognitive-debt",
+        "title": {
+          "ja": "認知的負債とは何か：AIに預けた手間の分だけ、余白は広がるか",
+          "en": "What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/cognitive-debt",
+          "en": "https://www.gyact-tech.com/en/essays/cognitive-debt"
+        }
+      },
+      "respondsTo": [
+        "filled-time-is-the-real-debt",
+        "accept-cognitive-offloading"
+      ],
+      "response": {
+        "ja": "預けることそのものは負債ではない。認知的負債は、何を預けていて、空いた手と時間を何に使っているのかを本人が把握していない状態を指すと読むほうが実態に近い。",
+        "en": "Handing things off is not the debt. Cognitive debt is better read as not knowing what one has handed off, or what the freed hands and time are being used for."
+      },
+      "objections": [],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "the-line-is-drawn-by-users"
+      ],
+      "since": "2026-11-15",
+      "updated": "2026-11-15",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-offloading-is-extended-mind",
+        "en": "https://www.gyact-tech.com/en/thought#claim-offloading-is-extended-mind"
+      },
+      "history": [],
+      "retired": null
+    }
+  ]
+}

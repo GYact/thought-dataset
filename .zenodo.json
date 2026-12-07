@@ -1,0 +1,14 @@
+{
+  "upload_type": "dataset",
+  "title": "The Thought of Yukito Go: claims, objections and their history (郷由稀斗の思想)",
+  "creators": [{ "name": "Go, Yukito" }],
+  "description": "<p>The thought of Yukito Go (郷由稀斗), a technohumanist entrepreneur and engineer, split into machine-readable claims: positions, principles, hypotheses, open questions, observations, and objections raised against his positions with his replies. Each claim quotes the sentence it comes from in his essays on gyact-tech.com, or records the date he approved it. Revised claims keep their earlier wordings and the reason for the change; withdrawn claims have status retired and are not his current view. For an objection, the statement is the counterargument, not his view; his reply is in response.</p><p>Files: data/thought.json (Japanese and English, version 2 schema), data/thought.ja.md and data/thought.en.md (the same content as Markdown). Each release is a snapshot of https://www.gyact-tech.com/thought.json; the live data and a read-only MCP server are at https://www.gyact-tech.com/thought and https://www.gyact-tech.com/mcp.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "jpn",
+  "keywords": ["technohumanism", "AI ethics", "philosophy of technology", "AI safety", "P(doom)", "cognitive debt", "テクノヒューマニズム", "余白"],
+  "related_identifiers": [
+    { "identifier": "https://www.gyact-tech.com/thought", "relation": "isDerivedFrom", "scheme": "url" },
+    { "identifier": "https://www.gyact-tech.com/thought.json", "relation": "isIdenticalTo", "scheme": "url" }
+  ]
+}

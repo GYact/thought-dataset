@@ -1,0 +1,65 @@
+name: sync
+on:
+  schedule:
+    - cron: "0 1 * * 1" # 毎週月曜 10:00 JST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Fetch the live data
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          curl -fsS --max-time 30 https://www.gyact-tech.com/thought.json -o "$tmp/thought.json"
+          curl -fsS --max-time 30 https://www.gyact-tech.com/thought.md -o "$tmp/thought.ja.md"
+          curl -fsS --max-time 30 https://www.gyact-tech.com/en/thought.md -o "$tmp/thought.en.md"
+          # 壊れた応答 (HTML のエラーページなど) で写しを上書きしない
+          jq -e '(.version | type == "number") and (.claims | length > 0)' "$tmp/thought.json" > /dev/null
+          grep -q '^#' "$tmp/thought.ja.md"
+          grep -q '^#' "$tmp/thought.en.md"
+          jq . "$tmp/thought.json" > data/thought.json
+          cp "$tmp/thought.ja.md" data/thought.ja.md
+          cp "$tmp/thought.en.md" data/thought.en.md
+      - name: Commit and release when changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          has_release=true
+          gh release view --json tagName > /dev/null 2>&1 || has_release=false
+          if git diff --quiet -- data && [ "$has_release" = true ]; then
+            echo "no change"
+            exit 0
+          fi
+          if ! git diff --quiet -- data; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+            git add data
+            git commit -q -m "data: $(jq -r .updated data/thought.json) の公開データを取り込む"
+            git push -q origin HEAD:main
+          fi
+          version="$(jq -r .version data/thought.json)"
+          updated="$(jq -r .updated data/thought.json)"
+          base="v${version}.${updated//-/}"
+          tag="$base"
+          n=1
+          while git rev-parse -q --verify "refs/tags/$tag" > /dev/null; do
+            n=$((n + 1))
+            tag="${base}.${n}"
+          done
+          current="$(jq '[.claims[] | select(.status != "retired")] | length' data/thought.json)"
+          objections="$(jq '[.claims[] | select(.type == "objection" and .status != "retired")] | length' data/thought.json)"
+          retired="$(jq '[.claims[] | select(.status == "retired")] | length' data/thought.json)"
+          gh release create "$tag" --target "$(git rev-parse HEAD)" \
+            --title "$tag ($updated)" \
+            --notes "Snapshot of https://www.gyact-tech.com/thought.json as of ${updated}: ${current} current claims (including ${objections} objections), ${retired} withdrawn."

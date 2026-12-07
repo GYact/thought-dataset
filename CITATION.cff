@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "The Thought of Yukito Go: claims, objections and their history"
+authors:
+  - family-names: Go
+    given-names: Yukito
+license: CC-BY-4.0
+url: "https://www.gyact-tech.com/thought"
+repository-code: "https://github.com/GYact/thought-dataset"
+keywords:
+  - technohumanism
+  - AI ethics
+  - philosophy of technology
