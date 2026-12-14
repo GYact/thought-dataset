@@ -135,11 +135,11 @@ Time spent doing nothing, and time that lies outside efficiency. He holds that t
 
 ## Quoting and citing
 
-The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, "title", gyact-tech.com. If you find a factual error or something out of date, please let me know through the [contact page](https://www.gyact-tech.com/en/contact).
+The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, "title", gyact-tech.com. To cite the claims data in a paper, use the DOI of the versions archived on Zenodo (10.5281/zenodo.24917895). If you find a factual error or something out of date, please let me know through the [contact page](https://www.gyact-tech.com/en/contact).
 
 ## Claims
 
-The positions above, split into single claims. Each one carries the sentence from the source essay exactly as written, in the Japanese original. The same data is available as JSON: [/thought.json](https://www.gyact-tech.com/thought.json). AI agents can search it through an MCP server: https://www.gyact-tech.com/mcp
+The positions above, split into single claims. Each one carries the sentence from the source essay exactly as written, in the Japanese original. The same data is available as JSON: [/thought.json](https://www.gyact-tech.com/thought.json). AI agents can search it through an MCP server: https://www.gyact-tech.com/mcp. Versioned snapshots are archived on Zenodo and can be cited by DOI: [doi:10.5281/zenodo.24917895](https://doi.org/10.5281/zenodo.24917895)
 
 ### Positions
 

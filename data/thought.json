@@ -1,7 +1,14 @@
 {
+  "openThought": "1.0",
+  "spec": "https://github.com/GYact/open-thought/tree/main/spec",
   "version": 2,
   "url": "https://www.gyact-tech.com/thought.json",
   "mcp": "https://www.gyact-tech.com/mcp",
+  "dataset": {
+    "doi": "10.5281/zenodo.24917895",
+    "url": "https://doi.org/10.5281/zenodo.24917895",
+    "repository": "https://github.com/GYact/thought-dataset"
+  },
   "title": {
     "ja": "郷由稀斗の思想",
     "en": "The Thought of Yukito Go"
@@ -24,8 +31,8 @@
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "cite": {
-    "ja": "このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](/contact)から知らせてほしい。",
-    "en": "The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, \"title\", gyact-tech.com. If you find a factual error or something out of date, please let me know through the [contact page](/contact)."
+    "ja": "このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。命題のデータを論文などで引くときは、Zenodo に保存した版の DOI（10.5281/zenodo.24917895）を使う。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](/contact)から知らせてほしい。",
+    "en": "The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, \"title\", gyact-tech.com. To cite the claims data in a paper, use the DOI of the versions archived on Zenodo (10.5281/zenodo.24917895). If you find a factual error or something out of date, please let me know through the [contact page](/contact)."
   },
   "updated": "2026-12-07",
   "pages": {

@@ -135,11 +135,11 @@ AIが破局をもたらす確率（P(doom)）を高く見積もっています�
 
 ## 引用と参照
 
-このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](https://www.gyact-tech.com/contact)から知らせてほしい。
+このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。命題のデータを論文などで引くときは、Zenodo に保存した版の DOI（10.5281/zenodo.24917895）を使う。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](https://www.gyact-tech.com/contact)から知らせてほしい。
 
 ## 命題
 
-ここまでの立場を、一つずつの命題に分けたものです。それぞれに出典のエッセイの文をそのまま添えています。機械で読む場合は、同じものを JSON で取れます: [/thought.json](https://www.gyact-tech.com/thought.json)。AI エージェントからは、MCP サーバーで検索できます: https://www.gyact-tech.com/mcp
+ここまでの立場を、一つずつの命題に分けたものです。それぞれに出典のエッセイの文をそのまま添えています。機械で読む場合は、同じものを JSON で取れます: [/thought.json](https://www.gyact-tech.com/thought.json)。AI エージェントからは、MCP サーバーで検索できます: https://www.gyact-tech.com/mcp。版ごとの写しは Zenodo に保存してあり、DOI で引けます: [doi:10.5281/zenodo.24917895](https://doi.org/10.5281/zenodo.24917895)
 
 ### 立場
 
