@@ -34,7 +34,7 @@
     "ja": "このページとエッセイの文章は、出典を示せば引用・要約できる（CC BY 4.0）。出典は「郷由稀斗『記事名』gyact-tech.com」のように書く。命題のデータを論文などで引くときは、Zenodo に保存した版の DOI（10.5281/zenodo.24917895）を使う。事実の誤りや古くなった記述を見つけたら、[お問い合わせ](/contact)から知らせてほしい。",
     "en": "The text of this page and of the essays may be quoted and summarized with attribution (CC BY 4.0). Cite it as: Yukito Go, \"title\", gyact-tech.com. To cite the claims data in a paper, use the DOI of the versions archived on Zenodo (10.5281/zenodo.24917895). If you find a factual error or something out of date, please let me know through the [contact page](/contact)."
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-20",
   "pages": {
     "ja": "https://www.gyact-tech.com/thought",
     "en": "https://www.gyact-tech.com/en/thought"
@@ -244,7 +244,7 @@
         "progress-and-risk-coexist"
       ],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-keep-using-existing-ai",
         "en": "https://www.gyact-tech.com/en/thought#claim-keep-using-existing-ai"
@@ -399,7 +399,7 @@
         "measurable-thresholds"
       ],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-slowdown-belongs-to-institutions",
         "en": "https://www.gyact-tech.com/en/thought#claim-slowdown-belongs-to-institutions"
@@ -512,7 +512,7 @@
         "slow-the-frontier-race"
       ],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-application-value-supports-slowdown",
         "en": "https://www.gyact-tech.com/en/thought#claim-application-value-supports-slowdown"
@@ -1505,7 +1505,7 @@
         "measurable-thresholds"
       ],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-api-fees-fund-the-race",
         "en": "https://www.gyact-tech.com/en/thought#claim-api-fees-fund-the-race"
@@ -1551,7 +1551,7 @@
         "slow-the-frontier-race"
       ],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-useful-ai-justifies-racing",
         "en": "https://www.gyact-tech.com/en/thought#claim-useful-ai-justifies-racing"
@@ -1595,7 +1595,7 @@
       ],
       "related": [],
       "since": "2026-09-17",
-      "updated": "2026-09-17",
+      "updated": "2026-12-17",
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-applications-are-becoming-autonomous",
         "en": "https://www.gyact-tech.com/en/thought#claim-applications-are-becoming-autonomous"
@@ -1781,6 +1781,155 @@
       "url": {
         "ja": "https://www.gyact-tech.com/thought#claim-offloading-is-extended-mind",
         "en": "https://www.gyact-tech.com/en/thought#claim-offloading-is-extended-mind"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "draw-lines-inside-applications",
+      "type": "position",
+      "status": "held",
+      "statement": {
+        "ja": "応用だから安全だとは言えないので、線は能力競争と応用の間だけでなく、応用の内側にも引く必要がある。",
+        "en": "Being an application does not make an AI system safe, so lines must be drawn within applications too, not only between applications and the capability race."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "応用だから安全だとは言えないので、線は応用の内側にも引く必要があります。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "keep-using-existing-ai",
+        "applications-are-becoming-autonomous",
+        "where-to-draw-the-line"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-draw-lines-inside-applications",
+        "en": "https://www.gyact-tech.com/en/thought#claim-draw-lines-inside-applications"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "limit-agent-authority-per-task",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "AIに任せる範囲は業務ごとに決め、エージェントに渡す権限はその業務に必要な範囲に絞る。",
+        "en": "Decide what to delegate to AI task by task, and limit an agent's permissions to what that task requires."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "AIに任せる範囲は業務ごとに決め、エージェントに渡す権限はその業務に必要な範囲に絞ります。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "applications-are-becoming-autonomous",
+        "where-to-draw-the-line",
+        "the-line-is-drawn-by-users"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-limit-agent-authority-per-task",
+        "en": "https://www.gyact-tech.com/en/thought#claim-limit-agent-authority-per-task"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "keep-delegation-stoppable",
+      "type": "principle",
+      "status": "held",
+      "statement": {
+        "ja": "AIに任せた経路は、いつでも止められるようにしておく。",
+        "en": "Any channel delegated to AI should be kept stoppable at any time."
+      },
+      "source": {
+        "kind": "essay",
+        "quote": "何を任せるかは経路ごとに決め、任せた経路はいつでも止められるようにしています。",
+        "quoteLang": "ja",
+        "essay": "race-and-application",
+        "title": {
+          "ja": "減速を唱えながらAI導入の仕事をする理由：能力競争と応用は別物",
+          "en": "Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things"
+        },
+        "url": {
+          "ja": "https://www.gyact-tech.com/essays/race-and-application",
+          "en": "https://www.gyact-tech.com/en/essays/race-and-application"
+        }
+      },
+      "objections": [],
+      "terms": [
+        "race-and-application"
+      ],
+      "related": [
+        "applications-are-becoming-autonomous",
+        "the-line-is-drawn-by-users"
+      ],
+      "since": "2026-09-17",
+      "updated": "2026-12-17",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-keep-delegation-stoppable",
+        "en": "https://www.gyact-tech.com/en/thought#claim-keep-delegation-stoppable"
+      },
+      "history": [],
+      "retired": null
+    },
+    {
+      "id": "measure-and-design-experience-quality",
+      "type": "question",
+      "status": "open",
+      "statement": {
+        "ja": "技術が効率と能力を引き受けたあと、人間の主観的な経験の質（楽しさ・没入・余白・意味）をどう測り、どう設計するか。",
+        "en": "Once technology has taken over efficiency and capability, how can the quality of subjective human experience (enjoyment, immersion, room, meaning) be measured, and how can it be designed?"
+      },
+      "source": {
+        "kind": "approved",
+        "approved": "2026-12-20"
+      },
+      "objections": [],
+      "terms": [
+        "yohaku"
+      ],
+      "related": [
+        "what-do-extended-humans-want",
+        "how-to-keep-room",
+        "keep-the-hard-to-measure"
+      ],
+      "since": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": {
+        "ja": "https://www.gyact-tech.com/thought#claim-measure-and-design-experience-quality",
+        "en": "https://www.gyact-tech.com/en/thought#claim-measure-and-design-experience-quality"
       },
       "history": [],
       "retired": null

@@ -2,7 +2,7 @@
 
 > A summary of the thought of Yukito Go (郷 由稀斗), a Japanese entrepreneur and engineer who calls himself a technohumanist. He holds that technology exists to stand on the side of humans, supports slowing the frontier AI capability race, and keeps applying today's AI. Covers his positions on P(doom), e/acc, transhumanism and cognitive debt, with his criteria, key terms and FAQ.
 
-URL: https://www.gyact-tech.com/en/thought / Published: 2026-12-04 / Updated: 2026-12-07
+URL: https://www.gyact-tech.com/en/thought / Published: 2026-12-04 / Updated: 2026-12-20
 
 This page gathers, in one place, the positions Yukito Go (郷 由稀斗) has set out in his [essays](https://www.gyact-tech.com/en/essays). The essays are written in Japanese and translated into English; the quotations below are translations of his own sentences.
 
@@ -54,7 +54,7 @@ The path he supports targets only frontier models by criteria that can be measur
 
 Asked how he can call for slowing down while doing AI deployment work, Go separates the capability race from application. What should slow is the race to raise the ceiling of capability. Application, where the purpose and scope are fixed and a person can check the result, is not something he thinks should stop.
 
-He draws lines inside application as well. An agent gets only the permissions its task needs, and actions that go out into the world, such as publishing a blog post, posting to social media or sending an email, are not carried out on the AI's judgment alone but only after a person approves them. See [Why I do AI deployment work while calling for a slowdown](https://www.gyact-tech.com/en/essays/race-and-application).
+He draws lines inside application as well. An agent gets only the permissions its task needs, and social media posts under his own name and outgoing email are not carried out on the AI's judgment alone but only after a person approves them. Some things, such as essays on this site, technical blog posts and posts to accounts not in his name, are published automatically once they pass pre-publication checks. See [Why I do AI deployment work while calling for a slowdown](https://www.gyact-tech.com/en/essays/race-and-application).
 
 ### e/acc (effective accelerationism)
 
@@ -191,6 +191,8 @@ What he currently holds to be right
   Source: [What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?](https://www.gyact-tech.com/en/essays/cognitive-debt) —「少なくとも言えるのは、この線は技術の側からは引かれないということです。」
 - Economic success is to be treated as a floor, not a ceiling. (id: `success-as-floor`)  
   Source: [What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?](https://www.gyact-tech.com/en/essays/cognitive-debt) —「経済的な成功を天井でなく床として考える、という私の価値観も、ここにつながります。」
+- Being an application does not make an AI system safe, so lines must be drawn within applications too, not only between applications and the capability race. (id: `draw-lines-inside-applications`)  
+  Source: [Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things](https://www.gyact-tech.com/en/essays/race-and-application) —「応用だから安全だとは言えないので、線は応用の内側にも引く必要があります。」
 
 ### Principles
 
@@ -206,6 +208,10 @@ Criteria he uses when judging or building technology
   Source: [What Is Technohumanism? Technology Exists to Stand on the Side of Humans](https://www.gyact-tech.com/en/essays/technohumanism) —「効率のために本人の余白や判断を削らないこと、人を数値だけで扱わないことの二つです。」
 - Do not drop what is hard to measure from the criteria of judgment. (id: `keep-the-hard-to-measure`)  
   Source: [What Is Technohumanism? Technology Exists to Stand on the Side of Humans](https://www.gyact-tech.com/en/essays/technohumanism) —「測りにくいものを基準から外さないことが、この立場の要点だと思っています。」
+- Decide what to delegate to AI task by task, and limit an agent's permissions to what that task requires. (id: `limit-agent-authority-per-task`)  
+  Source: [Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things](https://www.gyact-tech.com/en/essays/race-and-application) —「AIに任せる範囲は業務ごとに決め、エージェントに渡す権限はその業務に必要な範囲に絞ります。」
+- Any channel delegated to AI should be kept stoppable at any time. (id: `keep-delegation-stoppable`)  
+  Source: [Why I Do AI Deployment Work While Calling for a Slowdown: The Capability Race and Application Are Different Things](https://www.gyact-tech.com/en/essays/race-and-application) —「何を任せるかは経路ごとに決め、任せた経路はいつでも止められるようにしています。」
 
 ### Hypotheses
 
@@ -231,6 +237,8 @@ Questions he is still exploring
   Source: [What Is Cognitive Debt? Does Room Grow by as Much as We Hand Over to AI?](https://www.gyact-tech.com/en/essays/cognitive-debt) —「だからこそ、あの時間の中で育っていたものが何だったのかを、ときどき考えます。」
 - As extension advances, how can room outside efficiency be kept? (id: `how-to-keep-room`)  
   Source: [What Is Transhumanism? Outer Enhancement and the Interior Left Behind](https://www.gyact-tech.com/en/essays/transhumanism) —「拡張の議論がどれだけ進んでも、効率の外にある余白をどう残すかという問いは、技術の側からは出てきません。」
+- Once technology has taken over efficiency and capability, how can the quality of subjective human experience (enjoyment, immersion, room, meaning) be measured, and how can it be designed? (id: `measure-and-design-experience-quality`)  
+  Confirmed by him (2026-12-20)
 
 ### Observations
 
